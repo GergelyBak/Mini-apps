@@ -9,7 +9,7 @@ function calculator(numInput1, operator, numInput2) {
   }
 
   // dividing with zero check
-  if (operator === '/') {
+  if (operator === '/' || operator === ':') {
     if (num2 === 0) {
       return 'Cannot divide by zero.';
     }
